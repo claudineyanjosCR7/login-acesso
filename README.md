@@ -4,6 +4,10 @@ Projeto de front-end desenvolvido por Claudiney (System Call).
 
 Interface de acesso com cartão branco sobre fotografia urbana.
 
+## Visualização do projeto
+
+![Login Acesso — captura de tela da interface](captura-de-tela.webp)
+
 ## Recursos
 
 - Campos de e-mail e senha e ícones ilustrativos de Google e Facebook.
