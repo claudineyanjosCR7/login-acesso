@@ -1,6 +1,6 @@
 # Login Acesso
 
-Protótipo de front-end desenvolvido por Claudiney (System Call).
+Projeto de front-end desenvolvido por Claudiney (System Call).
 
 Interface de acesso com cartão branco sobre fotografia urbana.
 
@@ -9,7 +9,7 @@ Interface de acesso com cartão branco sobre fotografia urbana.
 - Campos de e-mail e senha e ícones ilustrativos de Google e Facebook.
 - Layout adaptável a diferentes tamanhos de tela.
 - Estrutura semântica em HTML e estilização em CSS.
-- Versão demonstrativa: o formulário não autentica, não envia e não armazena credenciais. Os links e ícones de recuperação, cadastro e acesso social são apenas ilustrativos.
+- Escopo do projeto: o formulário não autentica, não envia e não armazena credenciais. Os links e ícones de recuperação, cadastro e acesso social são apenas ilustrativos.
 
 ## Tecnologias
 
